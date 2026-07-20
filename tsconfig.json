@@ -1,0 +1,12 @@
+{
+"compilerOptions": {
+"target": "es2016",
+"module": "commonjs",
+"rootDir": "./src", // Tempat kita menaruh file .ts
+"outDir": "./dist", // Tempat hasil compile .js nanti
+"esModuleInterop": true,
+"forceConsistentCasingInFileNames": true,
+"strict": true, // Mengaktifkan pengecekan tipe yang ketat
+"skipLibCheck": true
+}
+}
